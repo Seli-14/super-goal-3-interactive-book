@@ -2,81 +2,39 @@
 
 # كتاب ⁨Super Goal 3⁩ التفاعلي للسبّورة
 
-كتاب الطالب وكتاب التمارين لمقرر ⁨Super Goal 3⁩، للصف الثالث المتوسط في الفصل الدراسي الأول، معروضاً على سبّورة الفصل. كل سؤال تحته إجابته، ولكثير منها سبب الإجابة، تفتحها حين تريد. وفي البرنامج أدوات المعلم للكتابة والشرح. برنامج لويندوز يعمل بلا إنترنت.
+يعرض كتابَ الطالب وكتابَ التمارين لمقرّر ⁨Super Goal 3⁩، للصفّ الثالث المتوسّط في الفصل الدراسيّ الأوّل، على سبّورة الفصل، وإجابةُ كلّ سؤالٍ في مكانها. برنامجٌ مجّانيّ لويندوز، أعدّه معلّمٌ لزملائه المعلّمين، ويُستعمل داخل الصفّ والمدرسة.
 
-**[تنزيل آخر إصدار](https://github.com/Seli-14/super-goal-3-interactive-book/releases/latest)** (المثبّت نحو ⁨150⁩ ميجابايت)
+## من أين تحصل عليه
 
-ويندوز ⁨10⁩ أو ⁨11⁩ · لا يحتاج صلاحيات المدير · مجاني للمعلمين
+يُعطى البرنامج للمعلّمين عبر مجموعات المدارس وقنواتها التعليميّة. فاطلبه من مجموعة مدرستك أو من زميلٍ معلّم، وخذه كما هو دون تعديل.
 
-![تمرين من كتاب الطالب: إجابة السؤال الأول مفتوحة بخط اليد، وتحتها سبب الإجابة، وكلمة مظلّلة بالأصفر](images/answers.jpg)
+وبعد كلّ إصدارٍ جديد يُفتح التحميل من هذه الصفحة أيّاماً قليلة، ويُعلَن رابطها في مجموعات المدارس، فهي من قنواتها. ومن عنده البرنامج يعرض عليه البرنامجُ التحديثَ حين يفتحه في تلك الأيّام، ولا يثبّته إلّا بإذنه، وعمله يبقى كما هو.
 
-زر العين بجانب السؤال يفتح إجابته بخط يد واضح، ومع زر ⁨Help⁩ يظهر تلميح قبلها وسبب الإجابة بعدها. و«⁨Reveal all⁩» يفتح إجابات التمرين كلها.
+## الشروط
 
-## ما في البرنامج
+- البرنامج مجّانيّ، ويُستعمل داخل الصفّ الدراسيّ والمدرسة فقط، لأغراضٍ تعليميّة غير تجاريّة.
+- لك أن تعطي ملفّ التثبيت كما هو لزملائك المعلّمين، مجّاناً، عبر مجموعات المدارس. ولا يُرفع على المواقع العامّة ولا المتاجر ولا القنوات التجاريّة.
+- لا يُباع ولا يُؤجَّر، ولا يُؤخذ عليه مقابل، ولا يُدخَل في عملٍ مدفوع، ولا يُعدَّل، ولا يُنشر باسمٍ غير اسم صاحبه، ولا يُستخرج منه محتوى الكتاب ولا تُفكّ شيفرته.
+- نصوص كتاب ⁨Super Goal 3⁩ وصوره وتسجيلاته، وإجابات دليل المعلّم، ملكٌ لشركة ⁨McGraw Hill⁩ ولأصحاب حقوقها، ولا تنقل هذه الرخصة شيئاً من حقوقهم.
+- ومن حصل على البرنامج من غير هذه القنوات، أو استعمله خارج الصفّ والمدرسة، أو باعه، أو نشره في غيرها، فقد خالف هذه الشروط، ويتحمّل وحده مسؤوليّة فعله.
+- ويُقدَّم البرنامج كما هو، دون أيّ ضمان.
 
-الوحدات من ⁨1⁩ إلى ⁨6⁩ في كتاب الطالب وكتاب التمارين، ومعها وحدتا المراجعة ⁨Expansion⁩، منقولة من الكتاب المطبوع كما هي بصورها وجداولها. لكل تمرين إجاباته، ولكثير منها سبب الإجابة ومكانها في الكتاب. ورمز التسجيل المطبوع في الكتاب (مثل ⁨CD1 · Track 2⁩) زر يشغّل التسجيل، ولكل درس صفحة مفرداته بمعانيها بالعربية.
-
-## لقطات من البرنامج
-
-اللقطات من البرنامج نفسه على شاشة ⁨1920⁩×⁨1080⁩.
-
-### الكتابة على الصفحة
-
-![صفحة درس في ملء الشاشة: عبارة مظلّلة بالأصفر وخط أحمر تحت كلمة، وشريط الأدوات أسفل الصفحة](images/lesson.jpg)
-
-اكتب وظلّل وامسح على الصفحة نفسها، ويبقى ما تكتبه على الكلمة نفسها إذا كبّرت الخط أو تغيّرت الشاشة. وفي البرنامج مؤقّت، واختصارات لوحة المفاتيح المعتادة في البرامج الأخرى، وقلم العرض (الريموت) يفتح الإجابات ويقلّب الصفحات.
-
-### السبّورة خلف كل صفحة
-
-![السبّورة البيضاء وعليها قاعدة ظروف التكرار على شكل خريطة ذهنية: شكل بيضاوي في الوسط، وأربعة صناديق تصلها أسهم منحنية، وجدول، وعلامات صح وخطأ وأرقام، وتظليل](images/board.jpg)
-
-خلف كل صفحة سبّورة بيضاء تفتحها بزر ⁨Board⁩ أو مفتاح ⁨B⁩، وما تكتبه عليها يبقى مع تلك الصفحة. وفي اللقطة قاعدة الدرس على شكل خريطة ذهنية: أشكال وجدول، وأسهم منحنية تتصل بالأشكال وتتبعها إذا حرّكتها، وعلامات الصح والخطأ والأرقام، والقلم والتظليل، والكتابة بخط مدرسي واضح.
-
-### الفهرس وفصولك
-
-![الفهرس: ثلاثة فصول في أعلاه، وتحتها الوحدات بدروسها وأرقام صفحاتها](images/contents.jpg)
-
-فصولك في أعلى الفهرس، ولكل فصل كتابته على الصفحات، ويفتح الكتاب كل فصل من الصفحة التي وقف عندها.
-
-### كتاب التمارين
-
-![صفحة من كتاب التمارين بلونها الرمادي، والإجابات في الفراغات](images/workbook.jpg)
-
-صفحات كتاب التمارين بلونها الرمادي الذي يميّزها عن كتاب الطالب، والإجابات في الفراغات.
-
-### المفردات
-
-![صفحة المفردات: كلمات الدرس مرتبة كما في الكتاب، وتحت كل كلمة معناها بالعربية](images/vocab.jpg)
-
-كلمات الدرس مرتّبة كما في الكتاب. «⁨Show meanings⁩» يُظهر معانيها بالعربية، و«⁨Review⁩» مراجعة يختار فيها الطالب المعنى من أربعة.
-
-### التسجيل
-
-![التسجيل يعمل، والجملة المقروءة ظاهرة وما حولها باهت](images/player.jpg)
-
-الجملة التي تُقرأ تبقى واضحة وما حولها يخفت. ومعها «⁨Repeat sentence⁩» لإعادة الجملة، و«⁨Pause after each sentence⁩» للتوقّف بعد كل جملة، و«⁨Slower⁩» للإبطاء.
+ونصّ الرخصة كاملاً في أوّل شاشةٍ من التثبيت، ولا يكتمل التثبيت إلّا بالموافقة عليه.
 
 ## التثبيت
 
-1. افتح صفحة [الإصدارات](https://github.com/Seli-14/super-goal-3-interactive-book/releases/latest)، ونزّل ملف المثبّت الذي يبدأ اسمه بـ ⁨Super-Goal-3-Setup⁩.
-2. افتح الملف واتبع الخطوات. لا يحتاج صلاحيات المدير.
-3. إن ظهرت رسالة «⁨Windows protected your PC⁩» فاضغط «⁨More info⁩» ثم «⁨Run anyway⁩». تظهر لأن البرنامج جديد ولا يحمل توقيعاً مدفوعاً.
+1. افتح ملفّ التثبيت الذي يبدأ اسمه بـ ⁨Super-Goal-3-Setup⁩، واتّبع الخطوات. لا يحتاج صلاحيّات مدير الجهاز.
+2. إن ظهرت رسالة «⁨Windows protected your PC⁩» فاضغط «⁨More info⁩» ثمّ «⁨Run anyway⁩»، وفي ويندوز بالعربيّة: «مزيد من المعلومات» ثمّ «تشغيل على أي حال». تظهر لأنّ البرنامج جديد ولا يحمل توقيعاً رقميّاً.
 
-**ما يحتاجه الجهاز:** ويندوز ⁨10⁩ (الإصدار ⁨1809⁩ أو أحدث) أو ويندوز ⁨11⁩، بنظام ⁨64⁩ بت. ويحتاج البرنامج مكوّن ⁨WebView2⁩ من مايكروسوفت، وهو موجود في ويندوز ⁨11⁩ وفي أغلب أجهزة ويندوز ⁨10⁩، فإن لم يجده المثبّت نزّله، ويحتاج الإنترنت في تلك المرة فقط. ويعمل بالقلم واللمس والفأرة.
+يعمل على ويندوز ⁨10⁩ (الإصدار ⁨1809⁩ أو أحدث) أو ويندوز ⁨11⁩، بنظام ⁨64⁩ بت، ويحتاج مكوّن ⁨WebView2⁩ من مايكروسوفت، فإن لم يجده المثبّت نزّله. ويعمل بالقلم واللمس والفأرة.
 
-**نسخة بلا تثبيت:** في كل إصدار ملف ينتهي اسمه بـ ⁨portable.zip⁩، تفكّه وتفتح ⁨Super Goal 3.exe⁩. وهذه النسخة لا تنزّل ⁨WebView2⁩، فلا تعمل إلا على جهاز فيه هذا المكوّن.
+## عملك
 
-## عملك والتحديث
-
-فصولك وما تكتبه محفوظة على جهازك وحده، في مجلد لا يمسّه التحديث ولا إزالة البرنامج، ولا يُرسل إلى أحد. ومن نافذة ⁨About⁩ تحفظ عملك كله في ملف بزر «حفظ عملي في ملفّ»، وتعيده على جهاز آخر بزر «استرجاع من ملفّ». ويبحث البرنامج عن إصدار جديد حين يُفتح، ويسألك قبل أن ينزّله.
-
-## الرخصة
-
-البرنامج مجاني للتعليم، ولك أن تعطي ملف تثبيته كما هو لزملائك المعلمين. ولا يجوز بيعه ولا تأجيره ولا تعديله ولا نشره باسم غير اسم صاحبه إلا بإذن مكتوب منه. ومحتوى كتب ⁨Super Goal 3⁩ ونصوصها وصورها، ودليل المعلم، لأصحاب حقوقها، ولا تنقل هذه الرخصة شيئاً منها. ونص الرخصة كاملاً يعرضه المثبّت قبل التثبيت.
+فصولك وما تكتبه على جهازك وحده، لا يمسّه التحديث ولا إزالة البرنامج، ولا يُرسل إلى أحد. ولا يتّصل البرنامج بالإنترنت إلّا ليبحث عن تحديثٍ وينزّله.
 
 ## صاحب البرنامج
 
-سليم القرني، معلم لغة إنجليزية. © ⁨2026⁩ جميع الحقوق محفوظة.
+سليم القرني، معلّم اللغة الإنجليزيّة بتعليم تبوك. © ⁨2026⁩، حقوق البرنامج محفوظة لصاحبه، وحقوق الكتاب لأصحابها.
 
 </div>
 
@@ -86,14 +44,12 @@
 
 ## In English
 
-**Super Goal 3, the interactive book for the classroom board.** The Student Book and the Workbook of Super Goal 3 (Third Intermediate, first semester) on the board. Every question has its answer, and many have the reason for it, opened when you choose, and the teacher's tools for writing and explaining are on screen with it. A Windows program that works offline.
+**Super Goal 3, the interactive book for the classroom board.** It shows the Student Book and the Workbook of Super Goal 3 (Third Intermediate, first semester) on the classroom board, with each question's answer in its place. A free Windows program made by a teacher for fellow teachers, for use inside the classroom and the school.
 
-Units 1 to 6 of both books and the two Expansion units, as printed, with their pictures. The printed track marks play the recordings, and the sentence being read stays lit. You can write, highlight and erase on the page itself, and every page has a whiteboard behind it. Each class keeps its own marks and reopens where you stopped.
+**Where to get it:** from your school's teachers' group, unchanged. After each new release, downloading from this page is open for a few days and its link is shared in the school groups, so it is one of their channels. A program already installed offers the update when it is opened in those days, and installs it only when you agree.
 
-**Install:** download the installer whose name starts with Super-Goal-3-Setup from [Releases](https://github.com/Seli-14/super-goal-3-interactive-book/releases/latest) and open it. You need Windows 10 (version 1809 or later) or Windows 11, 64-bit, and no administrator rights. If Windows says "Windows protected your PC", choose More info, then Run anyway. If Microsoft WebView2 is missing, the installer downloads it, so it needs the internet that one time. Your classes and your writing stay on your computer, and updates and uninstalling leave them alone.
+**Terms:** free; for use inside the classroom and the school only, for educational, non-commercial purposes. You may give the installer, unchanged and free, to fellow teachers through school groups; not on public websites, stores or commercial channels. No selling, renting, charging, putting it into paid work or modifying it; no extracting the books' content or decompiling it. The texts, pictures and recordings of the Super Goal 3 books and the Teacher's Guide answers belong to McGraw Hill and the other rights holders. Whoever obtains it otherwise, uses it outside the classroom and the school, sells it, or publishes it anywhere else breaks these terms and alone bears the responsibility. Provided as is, without warranty. The full licence is on the installer's first screen.
 
-**Licence:** free for teaching, and you may give the installer, unchanged, to other teachers. You may not sell, rent or modify it, or publish it under another name, without the author's written permission. The Super Goal 3 books, their texts and pictures, and the Teacher's Guide belong to their rights holders.
-
-© 2026 Saleem Algarni, English teacher. All rights reserved.
+© 2026 Saleem Algarni, English teacher, Tabuk Education. Program rights reserved; the books' rights belong to their holders.
 
 </div>
